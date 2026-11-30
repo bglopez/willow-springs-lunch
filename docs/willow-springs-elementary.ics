@@ -34,11 +34,11 @@ UID:wses-2026-11-30@willow-springs-lunch
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-SUMMARY:WSES: Orange Popcrn Ckn & Bowl / Ckn Dmplngs
-DESCRIPTION:Entrees: Orange Popcorn Chicken & Rice Bowl\, Chicken & Vegetab
- le Dumplings\nGrains: Whole Grain Garlic Flatbread\nVegetables: Ginger Gla
- zed Carrots\, Steamed Buttered Broccoli\nFruits: 100% Juice Frozen Fruit C
- up\, Fruit Punch
+SUMMARY:WSES: Ckn Dmplngs / Oven Rstd Ckn Bites
+DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Oven Roasted Chicken B
+ ites\, Veggie Lo Mein\nGrab and go: String Cheese & Crackers Box\nGrains: 
+ WG Dinner Roll\nVegetables: Steamed Buttered Broccoli\nFruits: 100% Juice 
+ Frozen Fruit Cup\, Fruit Punch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,10 +46,8 @@ UID:wses-2026-12-01@willow-springs-lunch
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrains: WG Tortilla 
- Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fre
- sh Sweet Apple Slices\, Fresh Tart Apple Slices\nCondiment: Salsa
+SUMMARY:WSES: Nacho Ch Sauce
+DESCRIPTION:Entrees: Nacho Cheese Sauce\nGrains: WG Tortilla Chips
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -57,10 +55,9 @@ UID:wses-2026-12-02@willow-springs-lunch
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:WSES: Mac & Ch / Ch Filled Piz Sticks
-DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
- a Sticks\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory G
- reen Beans\nFruits: Strawberry Cup
+SUMMARY:WSES: Mac & Ch
+DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\nGrains: Fresh Baked
+  Dinner Roll\nVegetables: Savory Green Beans
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -68,10 +65,8 @@ UID:wses-2026-12-03@willow-springs-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:WSES: Bkd Popcrn Ckn / Hot Dog
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Butterball Turkey Hot Dog\nGra
- ins: Fresh Baked Dinner Roll\nVegetables: Vegetarian Baked Beans\, Baked C
- rinkle Cut French Fries\nFruits: Diced Peaches
+SUMMARY:WSES: Bkd Popcrn Ckn
+DESCRIPTION:Entrees: Baked Popcorn Chicken\nGrains: Fresh Baked Dinner Roll
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -80,10 +75,8 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:WSES: Ch/Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nVegetabl
- es: Mixed Vegetable Medley\nFruits: 100% Apple Juice\, 100% Apple Cherry J
- uice\, 100% Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nFres
- h Vegetables: Fresh Baby Carrots
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nFruits: 
+ 100% Fruit Blend Juice\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -94,8 +87,7 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:WSES: BBQ Ckn Drumstick / Carnival Corn Dog
 DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Carnival Corn Dog\nGrains: Fre
  sh Baked Dinner Roll\nVegetables: Glazed Carrots\, Steamed Buttered Brocco
- li\nFresh Fruits: Fresh Red Delicious Apples\, Fresh Golden Delicious Appl
- es\, Fresh Gala Apples
+ li
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -103,12 +95,10 @@ UID:wses-2026-12-08@willow-springs-lunch
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:WSES: Nacho Ch Sauce / Ch Quesa
-DESCRIPTION:Entrees: Nacho Cheese Sauce\, Mini Cheese Quesadillas\nGrains: 
- WG Tortilla Chips\nVegetables: Ranch Style Pinto Beans\, Flame Roasted Cor
- n & Jalapeno Blend\nFruits: 100% Apple Juice\, 100% Apple Cherry Juice\, 1
- 00% Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nGarnish: Shr
- edded Iceberg Lettuce\, Fresh Diced Tomatoes
+SUMMARY:WSES: Ch Quesa
+DESCRIPTION:Entrees: Mini Cheese Quesadillas\nGrains: WG Tortilla Chips\nVe
+ getables: Ranch Style Pinto Beans\, Flame Roasted Corn & Jalapeno Blend\nF
+ ruits: 100% Fruit Blend Juice\, 100% Grape Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -116,10 +106,9 @@ UID:wses-2026-12-09@willow-springs-lunch
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:WSES: Hmbrg/Chzbrg / MorningStar Burger / Grld Ch
+SUMMARY:WSES: Hmbrg/Chzbrg / Grld Ch
 DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
- \, MorningStar Plant Based Burger\, Grilled Cheese Sandwich\nVegetables: B
- aked Emoticon Potatoes\, Tomato Soup\nFresh Fruits: Fresh Oranges
+ \, Grilled Cheese Sandwich\nVegetables: Baked Emoticon Potatoes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -127,11 +116,8 @@ UID:wses-2026-12-10@willow-springs-lunch
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:WSES: Bkd Ckn Bites / Spaghetti w/ Meat Sauce
-DESCRIPTION:Entrees: Baked Chicken Bites\, Spaghetti with Meat Sauce\, Spag
- hetti with Marinara\nGrains: WG Garlic Breadstick\nVegetables: Savory Gree
- n Beans\nFruits: Strawberry Cup\nFresh Vegetables: Fresh Baby Carrots\nCon
- diment: Cranberry Sauce
+SUMMARY:WSES: Bkd Ckn Bites
+DESCRIPTION:Entrees: Baked Chicken Bites\nCondiment: Cranberry Sauce
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -140,25 +126,8 @@ DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:WSES: Ch/Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nVegetabl
- es: Mixed Vegetable Medley\nFruits: 100% Juice Frozen Fruit Cup\, Berry Am
- erica\, 100% Juice Frozen Fruit Cup\, Black Cheery\, 100% Juice Frozen Fru
- it Cup\, Strawberry\, 100% Juice Frozen Fruit Cup\, Fruit Punch\, 100% Jui
- ce Frozen Fruit Cup\, Watermelon\, 100% Juice Frozen Fruit Cup\, Green App
- le\, 100% Juice Frozen Fruit Cup\, Strawberry Lemonade\nFresh Vegetables: 
- Fresh Caprese Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wses-2026-12-14@willow-springs-lunch
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:WSES: Bkd Popcrn Ckn / 3 Bean Chili / 3-Bean Chili
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili\, Pla
- nt Based 3 Bean Chili with Cheddar Cheese\nGrains: Fresh Baked Dinner Roll
- \nVegetables: Savory Green Beans\, Baked Crinkle Cut French Fries\nFresh F
- ruits: Fresh Sweet Apple Slices\, Fresh Tart Apple Slices
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nFruits: 
+ 100% Juice Frozen Fruit Cup\, Fruit Punch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -166,21 +135,8 @@ UID:wses-2026-12-15@willow-springs-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrains: WG Tortilla 
- Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fre
- sh Oranges\nCondiment: Salsa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wses-2026-12-16@willow-springs-lunch
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:WSES: Bkd Mozz Ch Sticks / Rotini w/ Marin
-DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Rotini with Marinara\
- nGrains: Garlic Butter Dinner Roll\nVegetables: Marinara\, Steamed Broccol
- i\nFresh Fruits: Fresh Cantaloupe
+SUMMARY:WSES: Nacho Ch Sauce
+DESCRIPTION:Entrees: Nacho Cheese Sauce\nGrains: WG Tortilla Chips
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
