@@ -8,28 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-11-23@willow-springs-lunch
-DTSTAMP:20261123T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:WSES: Hot Dog / Seaside Fish Filet Sndwch
-DESCRIPTION:Entrees: Butterball Turkey Hot Dog\, Seaside Fish Filet Sandwic
- h\nGrab and go: Strawberry Yogurt Box\nVegetables: Baked Crinkle Cut Frenc
- h Fries\, BBQ Pinto Beans\, Seasoned Black Beans\nFruits: Sliced Pears
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wses-2026-11-24@willow-springs-lunch
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:WSES: Beef Nachos / Hatch Chili Queso
-DESCRIPTION:Entrees: Beef Nachos\, Hatch Chili Queso\nGrab and go: Peanut B
- utter & Crackers Box\nGrains: WG Tortilla Chips\nVegetables: Salsa\nFresh 
- Fruits: Fresh Apple Slices\nFresh Vegetables: Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-11-30@willow-springs-lunch
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
@@ -46,8 +24,10 @@ UID:wses-2026-12-01@willow-springs-lunch
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:WSES: Nacho Ch Sauce
-DESCRIPTION:Entrees: Nacho Cheese Sauce\nGrains: WG Tortilla Chips
+SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce
+DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrains: WG Tortilla 
+ Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fre
+ sh Sweet Apple Slices\nCondiment: Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
