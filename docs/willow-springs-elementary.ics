@@ -35,9 +35,10 @@ UID:wses-2026-12-02@willow-springs-lunch
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:WSES: Mac & Ch
-DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\nGrains: Fresh Baked
-  Dinner Roll\nVegetables: Savory Green Beans
+SUMMARY:WSES: Mac & Ch / Ch Filled Piz Sticks
+DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
+ a Sticks\nGrab and go: Strawberry Yogurt Box\nGrains: Fresh Baked Dinner R
+ oll\nVegetables: Marinara\, Savory Green Beans\nFruits: Strawberry Cup
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -45,8 +46,9 @@ UID:wses-2026-12-03@willow-springs-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:WSES: Bkd Popcrn Ckn
-DESCRIPTION:Entrees: Baked Popcorn Chicken\nGrains: Fresh Baked Dinner Roll
+SUMMARY:WSES: Bkd Popcrn Ckn / Hot Dog
+DESCRIPTION:Entrees: Baked Popcorn Chicken\, Butterball Turkey Hot Dog\nGra
+ ins: Fresh Baked Dinner Roll\nVegetables: Baked Emoticon Potatoes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
