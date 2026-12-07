@@ -68,10 +68,12 @@ UID:wses-2026-12-07@willow-springs-lunch
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:WSES: BBQ Ckn Drumstick / Carnival Corn Dog
-DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Carnival Corn Dog\nGrains: Fre
- sh Baked Dinner Roll\nVegetables: Glazed Carrots\, Steamed Buttered Brocco
- li
+SUMMARY:WSES: BBQ Ckn Drumstick / Ckn Tikka Masala
+DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Chicken Tikka Masala with Rice
+ \, Cheddar Cheese Chef Salad\nGrab and go: String Cheese & Crackers Box\nG
+ rains: Fresh Baked Dinner Roll\nVegetables: Glazed Carrots\, Steamed Butte
+ red Broccoli\, Garlic Green Beans\nFresh Fruits: Fresh Red Delicious Apple
+ s\, Fresh Bananas
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -157,6 +159,17 @@ DESCRIPTION:Entrees: Southwest Bean & Cheese Taquitos\, Nacho Cheese Sauce\
  nGrains: WG Tortilla Chips\nVegetables: Buttered Corn\, Seasoned Black Bea
  ns\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Tart Apple Slices\nCond
  iment: Salsa\, Sour Cream
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-06@willow-springs-lunch
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:WSES: Mac & Ch / Ch Filled Piz Sticks
+DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
+ a Sticks\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory G
+ reen Beans\nFruits: Strawberry Cup
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
