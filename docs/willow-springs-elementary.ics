@@ -8,18 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-11-30@willow-springs-lunch
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:WSES: Ckn Dmplngs / Oven Rstd Ckn Bites
-DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Oven Roasted Chicken B
- ites\, Veggie Lo Mein\nGrab and go: String Cheese & Crackers Box\nGrains: 
- WG Dinner Roll\nVegetables: Steamed Buttered Broccoli\nFruits: 100% Juice 
- Frozen Fruit Cup\, Fruit Punch
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-01@willow-springs-lunch
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -82,9 +70,9 @@ DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:WSES: Ch Quesa
-DESCRIPTION:Entrees: Mini Cheese Quesadillas\nGrains: WG Tortilla Chips\nVe
- getables: Ranch Style Pinto Beans\, Flame Roasted Corn & Jalapeno Blend\nF
- ruits: 100% Fruit Blend Juice\, 100% Grape Juice
+DESCRIPTION:Entrees: Mini Cheese Quesadillas\nGrab and go: Salsa & String C
+ heese Box\nGrains: WG Tortilla Chips\nVegetables: Ranch Style Pinto Beans\
+ , Flame Roasted Corn & Jalapeno Blend\nFruits: 100% Fruit Blend Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -170,6 +158,18 @@ SUMMARY:WSES: Mac & Ch / Ch Filled Piz Sticks
 DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
  a Sticks\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory G
  reen Beans\nFruits: Strawberry Cup
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-07@willow-springs-lunch
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:WSES: Bkd Popcrn Ckn / 3 Bean Chili
+DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili\nGrai
+ ns: Fresh Baked Dinner Roll\nVegetables: Steamed Broccoli\nFresh Fruits: F
+ resh Oranges\nFresh Vegetables: Fresh Baked Potato\nCondiment: Sour Cream\
+ , Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
