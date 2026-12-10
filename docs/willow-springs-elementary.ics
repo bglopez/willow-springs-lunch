@@ -8,28 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-01@willow-springs-lunch
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrains: WG Tortilla 
- Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fre
- sh Sweet Apple Slices\nCondiment: Salsa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wses-2026-12-02@willow-springs-lunch
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:WSES: Mac & Ch / Ch Filled Piz Sticks
-DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
- a Sticks\nGrab and go: Strawberry Yogurt Box\nGrains: Fresh Baked Dinner R
- oll\nVegetables: Marinara\, Savory Green Beans\nFruits: Strawberry Cup
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-03@willow-springs-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -80,9 +58,11 @@ UID:wses-2026-12-09@willow-springs-lunch
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:WSES: Hmbrg/Chzbrg / Grld Ch
+SUMMARY:WSES: Hmbrg/Chzbrg / Grld Ch / Chdr Ch Chef Sld
 DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
- \, Grilled Cheese Sandwich\nVegetables: Baked Emoticon Potatoes
+ \, Grilled Cheese Sandwich\, Cheddar Cheese Chef Salad\nGrab and go: Straw
+ berry Yogurt Box\nGrains: WG Tortilla Chips\nVegetables: Tomato Soup\, Bak
+ ed Crinkle Cut French Fries
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -105,12 +85,51 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nFruits:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wses-2026-12-14@willow-springs-lunch
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:WSES: Bkd Popcrn Ckn / 3-Bean Chili / Chdr Ch Chef Sld
+DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili with 
+ Cheddar Cheese\, Cheddar Cheese Chef Salad\nGrab and go: Vanilla Yogurt Bo
+ x\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green Beans\, Baked
+  Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Slices
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wses-2026-12-15@willow-springs-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:WSES: Nacho Ch Sauce
-DESCRIPTION:Entrees: Nacho Cheese Sauce\nGrains: WG Tortilla Chips
+SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce / Chdr Ch Chef Sld
+DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\, Cheddar Cheese Chef
+  Salad\nGrab and go: Salsa & String Cheese Box\nGrains: WG Tortilla Chips\
+ nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fresh Ora
+ nges
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2026-12-16@willow-springs-lunch
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:WSES: Bkd Mozz Ch Sticks / Rotini w/ Marin
+DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Rotini with Marinara\
+ , Cheddar Cheese Chef Salad\nGrab and go: Salsa & String Cheese Box\nGrain
+ s: Garlic Butter Dinner Roll\nVegetables: Marinara\, Steamed Broccoli\nFre
+ sh Fruits: Fresh Cantaloupe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2026-12-17@willow-springs-lunch
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:WSES: Chdr Ch Chef Sld / Hot Dog / Grld Ckn Wrap
+DESCRIPTION:Entrees: Cheddar Cheese Chef Salad\, Butterball Turkey Hot Dog\
+ , Grilled Chicken Wrap\nGrab and go: String Cheese & Crackers Box\, Strawb
+ erry Yogurt Box\nVegetables: Baked Crinkle Cut French Fries\, Steamed Broc
+ coli\nFruits: Pineapple Tidbits\nCondiment: Hot Dog Chili
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -118,8 +137,9 @@ UID:wses-2026-12-18@willow-springs-lunch
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:WSES: Ch/Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza
+SUMMARY:WSES: Ch/Pep Piz / Chdr Ch Chef Sld
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Cheddar
+  Cheese Chef Salad\nGrab and go: String Cheese & Crackers Box
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -127,14 +147,9 @@ UID:wses-2027-01-04@willow-springs-lunch
 DTSTAMP:20270104T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:WSES: Manager's Choice Entree / Ckn Dmplngs
-DESCRIPTION:Entrees: Manager's Choice Entree\, Chicken & Vegetable Dumpling
- s\nVegetables: Ginger Glazed Carrots\, Mixed Vegetable Medley\nFruits: 100
- % Juice Frozen Fruit Cup\, Berry America\, 100% Juice Frozen Fruit Cup\, B
- lack Cheery\, 100% Juice Frozen Fruit Cup\, Strawberry\, 100% Juice Frozen
-  Fruit Cup\, Fruit Punch\, 100% Juice Frozen Fruit Cup\, Watermelon\, 100%
-  Juice Frozen Fruit Cup\, Green Apple\, 100% Juice Frozen Fruit Cup\, Stra
- wberry Lemonade
+SUMMARY:WSES: Ckn Dmplngs
+DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\nFruits: 100% Juice Froz
+ en Fruit Cup\, Fruit Punch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -142,11 +157,9 @@ UID:wses-2027-01-05@willow-springs-lunch
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:WSES: Southwest Bean & Ch Taquitos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Southwest Bean & Cheese Taquitos\, Nacho Cheese Sauce\
- nGrains: WG Tortilla Chips\nVegetables: Buttered Corn\, Seasoned Black Bea
- ns\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Tart Apple Slices\nCond
- iment: Salsa\, Sour Cream
+SUMMARY:WSES: Nacho Ch Sauce
+DESCRIPTION:Entrees: Nacho Cheese Sauce\nGrains: WG Tortilla Chips\nVegetab
+ les: Buttered Corn\, Seasoned Black Beans
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -165,11 +178,18 @@ UID:wses-2027-01-07@willow-springs-lunch
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:WSES: Bkd Popcrn Ckn / 3 Bean Chili
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili\nGrai
- ns: Fresh Baked Dinner Roll\nVegetables: Steamed Broccoli\nFresh Fruits: F
- resh Oranges\nFresh Vegetables: Fresh Baked Potato\nCondiment: Sour Cream\
- , Salsa
+SUMMARY:WSES: Bkd Popcrn Ckn
+DESCRIPTION:Entrees: Baked Popcorn Chicken\nGrains: Fresh Baked Dinner Roll
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-08@willow-springs-lunch
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:WSES: Pep Piz
+DESCRIPTION:Entrees: Pepperoni Pizza\nFruits: 100% Apple Juice\, 100% Fruit
+  Blend Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
