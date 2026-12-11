@@ -8,17 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-03@willow-springs-lunch
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:WSES: Bkd Popcrn Ckn / Hot Dog
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Butterball Turkey Hot Dog\nGra
- ins: Fresh Baked Dinner Roll\nVegetables: Vegetarian Baked Beans\, Baked E
- moticon Potatoes\nFruits: Diced Peaches
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-04@willow-springs-lunch
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
