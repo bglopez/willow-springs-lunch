@@ -8,17 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-04@willow-springs-lunch
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:WSES: Pep Piz / Ch Piz
-DESCRIPTION:Entrees: Pepperoni Pizza\, Cheese Pizza\nVegetables: Mixed Vege
- table Medley\nFruits: 100% Apple Juice\, 100% Fruit Blend Juice\nFresh Veg
- etables: Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-07@willow-springs-lunch
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
