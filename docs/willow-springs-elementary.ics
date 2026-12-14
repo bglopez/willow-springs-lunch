@@ -181,4 +181,17 @@ DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Veggie Fried Rice\nGrains: Fre
  resh Vegetables: Quick Pickled Cucumber Sticks
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-12@willow-springs-lunch
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:WSES: Nacho Ch Sauce / Ch Quesa
+DESCRIPTION:Entrees: Nacho Cheese Sauce\, Mini Cheese Quesadillas\nGrains: 
+ WG Tortilla Chips\nFruits: 100% Apple Juice\, 100% Apple Cherry Juice\, 10
+ 0% Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nGarnish: Fres
+ h Diced Tomatoes\nFresh Vegetables: Fresh Tossed Salad\nCondiment: Sour Cr
+ eam
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
