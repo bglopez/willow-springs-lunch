@@ -8,19 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-07@willow-springs-lunch
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:WSES: BBQ Ckn Drumstick / Ckn Tikka Masala
-DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Chicken Tikka Masala with Rice
- \, Cheddar Cheese Chef Salad\nGrab and go: String Cheese & Crackers Box\nG
- rains: Fresh Baked Dinner Roll\nVegetables: Glazed Carrots\, Steamed Butte
- red Broccoli\, Garlic Green Beans\nFresh Fruits: Fresh Red Delicious Apple
- s\, Fresh Bananas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-08@willow-springs-lunch
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
@@ -69,9 +56,10 @@ DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:WSES: Bkd Popcrn Ckn / 3-Bean Chili / Chdr Ch Chef Sld
 DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili with 
- Cheddar Cheese\, Cheddar Cheese Chef Salad\nGrab and go: Vanilla Yogurt Bo
- x\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green Beans\, Baked
-  Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Slices
+ Cheddar Cheese\, Cheddar Cheese Chef Salad\nGrab and go: String Cheese & C
+ rackers Box\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green Bea
+ ns\, Baked Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Slice
+ s
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -192,6 +180,30 @@ DESCRIPTION:Entrees: Nacho Cheese Sauce\, Mini Cheese Quesadillas\nGrains:
  0% Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nGarnish: Fres
  h Diced Tomatoes\nFresh Vegetables: Fresh Tossed Salad\nCondiment: Sour Cr
  eam
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-13@willow-springs-lunch
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:WSES: Bkd Ckn Bites / Spaghetti w/ Meat Sauce
+DESCRIPTION:Entrees: Baked Chicken Bites\, Spaghetti with Meat Sauce\, Spag
+ hetti with Marinara\nGrains: WG Garlic Breadstick\nVegetables: Mixed Veget
+ able Medley\nFruits: Mixed Fruit\nFresh Vegetables: Fresh Baby Carrots\nCo
+ ndiment: Cranberry Sauce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-14@willow-springs-lunch
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:WSES: Hmbrg/Chzbrg / MorningStar Burger / Grld Ch
+DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
+ \, MorningStar Plant Based Burger\, Grilled Cheese Sandwich\nVegetables: B
+ aked Straight Cut French Fries\, Tomato Soup\nFresh Fruits: Fresh Bananas\
+ nGarnish: Fresh Sliced Tomatoes\, Pickle Chips\, Shredded Iceberg Lettuce
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
