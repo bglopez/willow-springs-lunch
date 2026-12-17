@@ -8,18 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-09@willow-springs-lunch
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:WSES: Hmbrg/Chzbrg / Grld Ch / Chdr Ch Chef Sld
-DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
- \, Grilled Cheese Sandwich\, Cheddar Cheese Chef Salad\nGrab and go: Straw
- berry Yogurt Box\nGrains: WG Tortilla Chips\nVegetables: Tomato Soup\, Bak
- ed Crinkle Cut French Fries
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-10@willow-springs-lunch
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -78,11 +66,10 @@ UID:wses-2026-12-17@willow-springs-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:WSES: Chdr Ch Chef Sld / Hot Dog / Grld Ckn Wrap
-DESCRIPTION:Entrees: Cheddar Cheese Chef Salad\, Butterball Turkey Hot Dog\
- , Grilled Chicken Wrap\nGrab and go: String Cheese & Crackers Box\, Strawb
- erry Yogurt Box\nVegetables: Baked Crinkle Cut French Fries\, Steamed Broc
- coli\nFruits: Pineapple Tidbits\nCondiment: Hot Dog Chili
+SUMMARY:WSES: 3 Bean Chili / Ckn Tikka Masala
+DESCRIPTION:Entrees: Plant Based 3 Bean Chili\, Chicken Tikka Masala with R
+ ice\nGrab and go: Vanilla Yogurt Box\nGrains: Whole Grain Crackers\nFresh 
+ Fruits: Fresh Sweet Apple Slices\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
