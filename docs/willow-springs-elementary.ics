@@ -177,4 +177,16 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Carniva
  \nFresh Vegetables: Fresh Caprese Salad
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-19@willow-springs-lunch
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:WSES: Ch Quesa / Beef Tacos
+DESCRIPTION:Entrees: Mini Cheese Quesadillas\, Beef & Cheddar Soft Tacos\nV
+ egetables: Flame Roasted Corn & Jalapeno Blend\nFresh Fruits: Fresh Anjou 
+ Pears\nFresh Vegetables: Fresh Made Pico de Gallo\nCondiment: Sour Cream\,
+  Salsa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
