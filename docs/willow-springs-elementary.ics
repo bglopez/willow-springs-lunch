@@ -189,4 +189,15 @@ DESCRIPTION:Entrees: Mini Cheese Quesadillas\, Beef & Cheddar Soft Tacos\nV
   Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-20@willow-springs-lunch
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:WSES: Bkd Ckn Bites / Rotini Marin
+DESCRIPTION:Entrees: Baked Chicken Bites\, Baked Rotini & Marinara\nGrains:
+  WG Garlic Breadstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits:
+  Fresh Oranges\nFresh Vegetables: Fresh Caprese Salad
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

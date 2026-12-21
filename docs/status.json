@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "feeds": [
     {
       "name": "Willow Springs Elementary Lunch",
       "slug": "willow-springs-elementary",
-      "days": 16,
-      "through": "2027-01-19"
+      "days": 17,
+      "through": "2027-01-20"
     }
   ]
 }
