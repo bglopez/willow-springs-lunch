@@ -8,19 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-14@willow-springs-lunch
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:WSES: Bkd Popcrn Ckn / 3-Bean Chili / Chdr Ch Chef Sld
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili with 
- Cheddar Cheese\, Cheddar Cheese Chef Salad\nGrab and go: String Cheese & C
- rackers Box\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green Bea
- ns\, Baked Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Slice
- s
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-15@willow-springs-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -198,6 +185,17 @@ SUMMARY:WSES: Bkd Ckn Bites / Rotini Marin
 DESCRIPTION:Entrees: Baked Chicken Bites\, Baked Rotini & Marinara\nGrains:
   WG Garlic Breadstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits:
   Fresh Oranges\nFresh Vegetables: Fresh Caprese Salad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-21@willow-springs-lunch
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:WSES: Hot Dog / Grld Ckn Wrap
+DESCRIPTION:Entrees: Butterball Turkey Hot Dog\, Grilled Chicken Wrap\nVege
+ tables: Vegetarian Baked Beans\nFruits: 100% Fruit Blend Juice\nFresh Vege
+ tables: Creamy Coleslaw\nCondiment: Hot Dog Chili
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
