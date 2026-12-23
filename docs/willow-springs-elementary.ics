@@ -8,17 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-15@willow-springs-lunch
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:WSES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrab and go: String 
- Cheese & Crackers Box\nGrains: WG Tortilla Chips\nVegetables: Buttered Cor
- n\, Seasoned Black Beans\nFresh Fruits: Fresh Oranges
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-16@willow-springs-lunch
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -196,6 +185,17 @@ SUMMARY:WSES: Hot Dog / Grld Ckn Wrap
 DESCRIPTION:Entrees: Butterball Turkey Hot Dog\, Grilled Chicken Wrap\nVege
  tables: Vegetarian Baked Beans\nFruits: 100% Fruit Blend Juice\nFresh Vege
  tables: Creamy Coleslaw\nCondiment: Hot Dog Chili
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-22@willow-springs-lunch
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:WSES: Ch/Pep Piz / Manager's Choice Entree
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Manager
+ 's Choice Entree\nFruits: Sliced Peaches\nFresh Vegetables: Cheez-It Caesa
+ r Salad\, Sugar Roasted Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
