@@ -8,17 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-16@willow-springs-lunch
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:WSES: Bkd Mozz Ch Sticks / Ch Filled Piz Sticks
-DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Cheese Filled Pizza S
- ticks\, Rotini with Marinara\nGrains: Garlic Butter Dinner Roll\nVegetable
- s: Marinara\nFresh Fruits: Fresh Oranges
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2026-12-17@willow-springs-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
