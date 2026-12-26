@@ -8,17 +8,6 @@ NAME:Willow Springs Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wses-2026-12-18@willow-springs-lunch
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:WSES: Ch/Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nFresh Fr
- uits: Fresh Sweet Apple Slices\nFresh Vegetables: Fresh Baby Carrots\, Fre
- sh Tossed Salad\, Fresh Cucumber Sticks\, Fresh Grape Tomatoes
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wses-2027-01-04@willow-springs-lunch
 DTSTAMP:20270104T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -174,6 +163,17 @@ SUMMARY:WSES: Ch/Pep Piz / Manager's Choice Entree
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Manager
  's Choice Entree\nFruits: Sliced Peaches\nFresh Vegetables: Cheez-It Caesa
  r Salad\, Sugar Roasted Baby Carrots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wses-2027-01-25@willow-springs-lunch
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:WSES: Ckn Dmplngs / Veggie Lo Mein
+DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Veggie Lo Mein\nVegeta
+ bles: Ginger Glazed Carrots\, Mixed Vegetable Medley\nFruits: Diced Peache
+ s
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
